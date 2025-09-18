@@ -12,20 +12,27 @@
 	<artifactId>springbootRest-Proj06</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
-	<name>springbootRest-Proj06</name>
-	<description>Spring BOOT Rest Proj 06 - Mini Project</description>
-	<url/>
+	<name>Task Management REST API</name>
+	<description>A comprehensive Spring Boot REST API for managing tasks with full CRUD operations, built with modern Java technologies and best practices.</description>
+	<url>https://github.com/yourusername/springbootRest-Proj06</url>
 	<licenses>
-		<license/>
+		<license>
+			<name>MIT License</name>
+			<url>https://opensource.org/licenses/MIT</url>
+		</license>
 	</licenses>
 	<developers>
-		<developer/>
+		<developer>
+			<name>Mohan Siva Sai T</name>
+			<email>thotamohansivasai@gmail.com</email>
+			<organization>Side Project</organization>
+		</developer>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
+		<connection>scm:git:git://github.com/yourusername/springbootRest-Proj06.git</connection>
+		<developerConnection>scm:git:ssh://github.com:yourusername/springbootRest-Proj06.git</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/yourusername/springbootRest-Proj06</url>
 	</scm>
 	<properties>
 		<java.version>21</java.version>
